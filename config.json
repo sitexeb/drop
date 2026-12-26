@@ -1,106 +1,108 @@
 {
   "layer1": {
-    "niches": ["fashion", "shoes", "jewelry", "accessories", "wellness"],
-    "max_trends": 15,
-    "max_seed_keywords": 80,
+    "niches": [
+      "furniture", "bedroom", "space_saving", "garden_furniture",
+      "garden_structures", "outdoor_living", "garden_tools",
+      "home_appliances", "kitchen", "home", "home_decor",
+      "bathroom", "diy", "travel", "smart_gadgets", "gaming",
+      "fitness", "beauty_tools", "outdoor", "desk_gadgets",
+      "mobile_tech", "creative_hobbies", "productivity"
+    ],
+    "max_trends": 25,
+    "max_seed_keywords": 240,
     "max_products_per_keyword": 20,
-    "regions": ["US", "Europe", "Korea", "Japan", "LatinAmerica", "Africa"],
-    "max_region_trends": 10,
+    "regions": ["Europe"],
+    "max_region_trends": 15,
     "seen_pids_path": "layer1/output/seen_pids.json",
-
     "cj_price_multiplier": 1.33,
-
+    "suppliers": [],
+    "price_filters": {
+      "currency": "EUR",
+      "min_cost": 8,
+      "max_cost": 2500,
+      "high_ticket_min_price": 300,
+      "high_ticket_share_pct": 25
+    },
+    "supplier_requirements": {
+      "preferred_suppliers": [
+        "dropXL (vidaXL)",
+        "BigBuy",
+        "CJ Dropshipping"
+      ],
+      "high_ticket_eu_warehouse_only": true,
+      "max_delivery_days_high_ticket": 10,
+      "require_stock": true
+    },
     "region_definitions": {
-      "US": {
-        "label": "United States",
-        "geo_codes": ["US"],
-        "tiktok_country": "US",
-        "tag": "Trend: USA"
-      },
-      "Europe": {
-        "label": "Europe",
-        "geo_codes": ["GB"],
-        "tiktok_country": "GB",
-        "tag": "Trend: Europe"
-      },
-      "Korea": {
-        "label": "South Korea",
-        "geo_codes": ["KR"],
-        "tiktok_country": "KR",
-        "tag": "Trend: Korea"
-      },
-      "Japan": {
-        "label": "Japan",
-        "geo_codes": ["JP"],
-        "tiktok_country": "JP",
-        "tag": "Trend: Japan"
-      },
-      "LatinAmerica": {
-        "label": "Latin America",
-        "geo_codes": ["BR"],
-        "tiktok_country": "BR",
-        "tag": "Trend: Latin America"
-      },
-      "Africa": {
-        "label": "Africa",
-        "geo_codes": ["ZA"],
-        "tiktok_country": "ZA",
-        "tag": "Trend: Africa"
-      }
+      "US": {"label": "United States", "geo_codes": ["US"], "tiktok_country": "US", "tag": "Trend: USA"},
+      "Europe": {"label": "Europe", "geo_codes": ["FR", "DE", "ES", "IT", "GB"], "tiktok_country": "FR", "tag": "Trend: Europe"},
+      "Korea": {"label": "South Korea", "geo_codes": ["KR"], "tiktok_country": "KR", "tag": "Trend: Korea"},
+      "Japan": {"label": "Japan", "geo_codes": ["JP"], "tiktok_country": "JP", "tag": "Trend: Japan"},
+      "LatinAmerica": {"label": "Latin America", "geo_codes": ["BR"], "tiktok_country": "BR", "tag": "Trend: Latin America"},
+      "Africa": {"label": "Africa", "geo_codes": ["ZA"], "tiktok_country": "ZA", "tag": "Trend: Africa"}
     },
-
     "seed_categories": {
-      "Fashion": [
-        "maxi dress", "midi dress", "mini dress", "evening dress", "party dress",
-        "casual dress", "bodycon dress", "sweater dress",
-        "t-shirt", "blouse", "shirt", "tank top", "bodysuit", "crop top", "sweater", "hoodie",
-        "jeans", "wide leg pants", "leggings", "shorts", "maxi skirt", "midi skirt", "mini skirt",
-        "lounge set", "two piece set", "knit set", "active set",
-        "denim jacket", "trench coat", "blazer", "cardigan", "vest"
-      ],
-      "Shoes": ["sneakers", "heels", "sandals", "flats", "boots", "slippers"],
-      "Jewelry": [
-        "pendant necklace", "chain necklace", "choker", "layered necklace",
-        "stud earrings", "hoop earrings", "drop earrings", "ear cuff",
-        "bangle", "chain bracelet", "tennis bracelet", "charm bracelet",
-        "stacking rings", "statement ring", "adjustable ring", "watch", "anklet"
-      ],
-      "Accessories": [
-        "tote bag", "crossbody bag", "shoulder bag", "handbag", "backpack", "mini bag", "evening bag",
-        "cat eye sunglasses", "oversized sunglasses", "hair clips", "claw clip", "headband", "scrunchies",
-        "belt", "wallet", "card holder", "phone case", "phone strap", "magsafe wallet",
-        "cosmetic bag", "travel jewelry case", "travel organizer", "passport holder", "luggage tag"
-      ],
-      "Wellness": [
-        "resistance bands", "dumbbells", "jump rope", "pilates ring", "pilates ball",
-        "yoga mat", "cork yoga mat", "yoga block", "yoga strap",
-        "foam roller", "stretch strap", "massage ball", "massage gun", "mini massage gun",
-        "massage roller stick", "foot massager",
-        "posture corrector", "back support brace", "seat cushion",
-        "glass water bottle", "stainless steel water bottle", "tumbler", "shaker bottle"
-      ]
+      "Furniture": ["sofa", "sofa bed", "modular sofa", "corner sofa", "convertible sofa with storage", "recliner armchair", "accent chair", "coffee table", "lift top coffee table", "TV stand cabinet", "sideboard cabinet", "extendable dining table", "dining chair set", "bookshelf", "shoe cabinet bench", "console table"],
+      "Bedroom": ["murphy bed", "wall bed with sofa", "built in bed with storage", "storage bed frame", "upholstered bed frame", "loft bed with desk", "daybed with trundle", "bunk bed", "memory foam mattress", "wardrobe closet system", "dresser chest of drawers", "bedside table", "vanity dressing table", "blackout curtains", "weighted blanket"],
+      "Space_Saving": ["folding dining table", "wall mounted folding desk", "storage ottoman", "folding guest bed", "hidden storage furniture", "room divider shelf", "multifunctional coffee table", "under stairs storage", "entryway storage bench", "over toilet storage cabinet"],
+      "Garden_Furniture": ["garden furniture set", "rattan lounge set", "outdoor corner sofa", "sun lounger", "garden daybed", "patio dining set", "hanging egg chair", "garden swing bench", "hammock with stand", "patio umbrella", "garden storage box", "outdoor cushions"],
+      "Garden_Structures": ["pergola", "bioclimatic pergola", "gazebo", "garden shed", "greenhouse", "raised garden bed", "privacy screen fence", "retractable awning", "carport", "outdoor storage cabinet"],
+      "Outdoor_Living": ["gas barbecue grill", "pellet grill", "outdoor pizza oven", "fire pit table", "patio heater", "above ground pool", "inflatable hot tub", "outdoor kitchen cabinet", "solar wall lights"],
+      "Garden_Tools": ["robot lawn mower", "cordless lawn mower", "pressure washer", "cordless hedge trimmer", "leaf blower", "garden hose reel", "drip irrigation kit", "compost bin", "wheelbarrow garden cart", "cordless pruning shears"],
+      "Home_Appliances": ["robot vacuum cleaner", "cordless stick vacuum", "wet dry floor cleaner", "carpet upholstery cleaner", "steam mop", "air purifier", "dehumidifier", "portable air conditioner", "electric fireplace", "oil filled radiator", "air fryer oven", "espresso machine"],
+      "Kitchen": ["vegetable chopper", "electric food chopper", "garlic press", "oil dispenser", "oil sprayer", "silicone cooking utensils", "air fryer accessories", "silicone air fryer liners", "kitchen organizer", "spice rack organizer", "under sink organizer", "dish drying rack", "sink caddy", "reusable food storage bags", "vacuum food sealer", "food storage containers", "refrigerator organizer", "egg dispenser", "milk frother", "portable blender", "digital kitchen scale", "meat thermometer", "pan lid organizer", "cutting board with container", "kitchen cleaning brush", "fruit washing basket", "kitchen island cart", "pantry storage cabinet"],
+      "Home": ["motion sensor night light", "sunset lamp", "LED ambient lighting", "smart LED strip", "under cabinet lighting", "solar garden lights", "motion sensor cabinet light", "portable table lamp", "rechargeable night light", "humidifier", "essential oil diffuser", "mini portable vacuum", "cordless cleaning brush", "window cleaning tool", "shower squeegee", "electric lint remover", "fabric shaver", "reusable cleaning roller", "silicone toilet brush", "shower organizer", "bathroom storage organizer", "bedside organizer", "drawer organizer", "foldable storage boxes", "space saving storage rack", "under bed storage bags", "cable management box", "door draft stopper", "self watering plant pot", "floor lamp", "area rug"],
+      "Home_Decor": ["3D wall panels", "modern wall clock", "minimalist table decor", "decorative LED lamp", "sunset projection lamp", "galaxy projector", "floating wall shelves", "decorative bookends", "artificial hanging plants", "vase decor", "LED neon wall sign", "photo clip string lights", "acrylic display stand", "decorative mirror", "ambient room lighting", "full length mirror"],
+      "Bathroom": ["shower head filter", "rotating shower organizer", "bathroom shelf organizer", "toothbrush holder with dispenser", "automatic toothpaste dispenser", "electric cleaning brush", "silicone bath mat", "foldable bathroom stool", "waterproof bathroom storage", "bathroom mirror anti fog film", "sink splash guard", "drain hair catcher", "shower foot scrubber", "bathroom towel holder", "bathroom vanity unit", "LED bathroom mirror cabinet", "heated towel rail"],
+      "DIY": ["magnetic tool holder", "mini precision tool kit", "electric screwdriver", "wall repair kit", "measuring laser tool", "reusable cable ties", "self adhesive hooks", "drill brush attachment", "furniture moving sliders", "adjustable wrench set", "magnetic screw tray", "corner clamps", "cordless drill set", "tool cabinet workbench"],
+      "Travel": ["compression packing cubes", "vacuum travel bags", "portable luggage scale", "travel pillow", "memory foam neck pillow", "portable travel blanket", "foldable travel bag", "travel toiletry organizer", "hanging toiletry bag", "travel shoe organizer", "electronic travel organizer", "cable organizer pouch", "portable luggage cup holder", "suitcase organizer", "travel laundry bag", "portable door lock", "travel bottle set", "collapsible water bottle", "portable phone stand", "universal travel adapter", "airplane foot hammock", "travel eye mask", "portable mini fan", "waterproof travel pouch", "passport document organizer"],
+      "Smart_Gadgets": ["automatic bottle opener", "digital measuring tape", "mini thermal printer", "portable label maker", "USB rechargeable fan", "mini projector", "portable phone tripod", "360 degree phone holder", "magnetic phone mount", "wireless charging stand", "desk vacuum cleaner", "digital alarm clock", "portable power bank", "USB desk accessories", "automatic touchless dispenser", "mini electric screwdriver", "precision screwdriver set", "magnetic pickup tool"],
+      "Gaming": ["RGB gaming desk lights", "gaming headset stand", "gaming controller charging dock", "gaming controller holder", "gaming mouse bungee", "gaming desk mat", "RGB mouse pad", "gaming cable management kit", "gaming headphone stand", "mechanical keyboard accessories", "custom keycaps", "keyboard cleaning kit", "gaming finger sleeves", "controller thumb grips", "gaming monitor light bar", "gaming desk organizer", "RGB LED light strips", "gaming chair footrest", "foldable gaming laptop stand", "portable gaming console case", "handheld console accessories", "gaming console storage stand", "RGB wall panels", "desk ambient lighting", "gaming microphone arm", "webcam privacy cover", "gaming wrist rest", "gaming setup accessories"],
+      "Fitness": ["resistance bands", "adjustable skipping rope", "push up board", "ab roller", "massage ball", "foam roller", "stretching strap", "pilates ring", "yoga block", "yoga mat organizer", "grip strength trainer", "wrist support straps", "gym water bottle", "shaker bottle", "sports towel", "running belt", "fitness resistance trainer"],
+      "Beauty_Tools": ["ice face roller", "facial cleansing brush", "silicone facial cleansing pad", "makeup brush cleaner", "electric makeup brush cleaner", "heated eyelash curler", "reusable makeup remover pads", "makeup organizer", "LED makeup mirror", "travel makeup organizer", "hair scalp massager", "heatless curling set", "hair styling brush", "electric nail drill", "nail art organizer"],
+      "Outdoor": ["portable camping light", "rechargeable camping lantern", "foldable camping chair", "portable camping shower", "waterproof dry bag", "portable picnic mat", "foldable outdoor table", "camping cookware set", "portable water container", "outdoor solar charger", "hiking water bottle", "portable mosquito net", "compact emergency flashlight", "foldable storage wagon", "waterproof phone pouch"],
+      "Desk_Gadgets": ["adjustable laptop stand", "foldable laptop stand", "ergonomic footrest", "desk cable organizer", "monitor light bar", "desk storage organizer", "magnetic cable clips", "keyboard cleaning kit", "screen cleaning kit", "headphone stand", "desk drawer organizer", "monitor riser", "portable laptop cleaning kit", "wrist rest pad"],
+      "Mobile_Tech": ["magnetic phone stand", "foldable phone holder", "tablet stand", "phone camera lens kit", "smartphone tripod", "wireless charging station", "USB C hub", "cable organizer", "magnetic charging cable", "phone cooling fan", "portable phone light", "tablet drawing stand", "phone screen cleaning kit", "portable touchscreen stylus", "foldable phone grip"],
+      "Creative_Hobbies": ["diamond painting kit", "3D pen", "mini thermal printer", "DIY candle making kit", "resin art supplies", "paint by numbers kit", "embroidery starter kit", "miniature house kit", "clay modeling tools", "calligraphy pen set", "portable drawing board", "scrapbooking supplies", "jewelry making tools", "DIY craft organizer", "sublimation craft accessories"],
+      "Productivity": ["digital planner tablet", "portable label maker", "magnetic whiteboard", "desk timer", "digital pomodoro timer", "weekly planner board", "reusable notebook", "document organizer", "desktop file organizer", "smart notebook", "foldable laptop desk", "portable document scanner", "cable management organizer", "desk storage system", "standing desk", "ergonomic office chair"]
     },
-
     "lifestyle_keywords": [
-      "clean girl aesthetic", "coquette aesthetic", "quiet luxury",
-      "minimalist fashion", "capsule wardrobe", "old money style",
-      "pilates aesthetic", "gift for her", "self care gifts"
+      "small living room furniture", "small space furniture", "space saving furniture",
+      "studio apartment ideas", "murphy bed ideas", "sofa bed for small space",
+      "living room makeover", "bedroom makeover ideas", "home renovation ideas",
+      "garden makeover", "patio decor ideas", "balcony ideas", "outdoor living space",
+      "backyard upgrades", "amenagement petit espace", "meuble gain de place",
+      "amenagement jardin", "salon de jardin", "TikTok made me buy it",
+      "Amazon must haves", "things that make life easier", "genius inventions",
+      "useful everyday gadgets", "life changing gadgets", "smart home gadgets",
+      "small kitchen gadgets", "kitchen organization hacks", "travel essentials",
+      "travel hacks", "space saving products", "home organization ideas",
+      "cleaning hacks", "viral home products", "small apartment essentials",
+      "gaming setup ideas", "gaming desk accessories", "RGB gaming room",
+      "gaming room makeover", "desk setup gadgets", "productivity gadgets",
+      "bathroom organization ideas", "creative DIY gadgets", "outdoor camping essentials",
+      "innovative kitchen tools", "practical everyday products", "satisfying gadgets",
+      "clever storage solutions", "must have travel gadgets"
     ]
   },
-
   "layer2": {
     "store_url": "",
-    "publish_immediately": true,
-    "products_per_publish_run": 15,
+    "publish_immediately": false,
+    "products_per_publish_run": 20,
     "publish_frequency_hours": 72,
     "empty_batch_retry_hours": 6,
     "registry_ttl_days": 120,
     "pricing": {
-      "min_margin_pct": 20.0,
-      "target_margin_pct": 25.0,
-      "max_margin_pct": 30.0,
+      "min_margin_pct": 20,
+      "target_margin_pct": 25,
+      "max_margin_pct": 30,
       "compare_at_multiplier": 1.35,
-      "min_absolute_profit": 5.0
+      "min_absolute_profit": 5,
+      "tiers": [
+        {"name": "standard", "max_cost": 100, "min_margin_pct": 20, "target_margin_pct": 25, "max_margin_pct": 30, "min_absolute_profit": 5},
+        {"name": "mid_ticket", "max_cost": 300, "min_margin_pct": 22, "target_margin_pct": 28, "max_margin_pct": 35, "min_absolute_profit": 30},
+        {"name": "high_ticket", "max_cost": 2500, "min_margin_pct": 25, "target_margin_pct": 30, "max_margin_pct": 38, "min_absolute_profit": 90}
+      ]
     }
   }
 }
